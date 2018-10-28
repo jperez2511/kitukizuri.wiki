@@ -1,0 +1,3 @@
+Bienvenido a kitukizuri wiki!
+
+te recomiendo ir en orden para que no te pierdas mucho ... 
