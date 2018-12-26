@@ -1,5 +1,7 @@
-# Bienvenido a kitukizuri wiki!
+# Inicio 
 
-Este paquete es muy versatil para desarrollar codigo pero hay que tener en cuenta que tiene ciertos lineamientos que hay que seguir para poder sacarle el mayor provecho. 
+Kitu kizuri es una herramienta que se divide en dos partes, la primera ayuda a tener el control sobre usuarios, modulos, roles y empresas en la aplicacion para que la informacion pueda ser filtrada segun la logica del negocio. 
 
-Sigue las recomendaciones en orden así tendrás una mejor experiencia de usuario.   
+la segunda parte automatiza la elavoracion de catalogos, esto permite que hacer un CRUD (Create Read Update Delete) sea rapido y facil. 
+
+por lo tanto veamos como se usa. 
